@@ -30,7 +30,7 @@ func day9_2025_A() throws -> Int {
 
 // MARK: - Part B
 
-private struct Tile {
+private struct Tile: Equatable {
     let x: Int
     let y: Int
 
@@ -52,10 +52,19 @@ private struct Tile {
         let height = abs(y - other.y + 1)
         return width * height
     }
+
+    func isInRectangle(cornerA: Tile, cornerC: Tile) -> Bool {
+        let minX = min(cornerA.x, cornerC.x)
+        let minY = min(cornerA.y, cornerC.y)
+        let maxX = max(cornerA.x, cornerC.x)
+        let maxY = max(cornerA.y, cornerC.y)
+        return (x > minX && x < maxX) && (minY...maxY).contains(y)
+        || (y > minY && y < maxY) && (minX...maxX).contains(x)
+    }
 }
 
 func day9_2025_B() throws -> Int {
-    let lines = try FileReader(filename: "day9_2025_example").getLines()
+    let lines = try FileReader(filename: "day9_2025_input").getLines()
     let tiles = lines.map { Tile(string: $0) }
     var areas = [Int]()
     for i in 0..<tiles.count {
@@ -65,18 +74,17 @@ func day9_2025_B() throws -> Int {
             // Do so for both corners that aren’t the red tiles
             let cornerA = tiles[i]
             let cornerC = tiles[j]
+            guard cornerA != cornerC else { continue }
             var widthToBIsValid = true
             var BIsAttained = false
             var nextTileIndex = (i+1) % tiles.count
             while widthToBIsValid && !BIsAttained {
                 let nextTile = tiles[nextTileIndex]
-                if cornerA.y < cornerC.y, nextTile.y > cornerA.y {
+                if nextTile.isInRectangle(cornerA: cornerA, cornerC: cornerC){
                     widthToBIsValid = false
-                } else if cornerA.y > cornerC.y, nextTile.y < cornerA.y {
-                    widthToBIsValid = false
-                } else if cornerA.y == cornerC.y, nextTile.y != cornerA.y {
-                    widthToBIsValid = false
-                } else if cornerA.x < cornerC.x, nextTile.x >= cornerC.x {
+                    continue
+                }
+                if cornerA.x < cornerC.x, nextTile.x >= cornerC.x {
                     BIsAttained = true
                 } else if cornerA.x > cornerC.x, nextTile.x <= cornerC.x {
                     BIsAttained = true
@@ -94,13 +102,11 @@ func day9_2025_B() throws -> Int {
             let cornerB = Tile(x: cornerC.x, y: cornerA.y)
             while heightToCIsValid && !CIsAttained {
                 let nextTile = tiles[nextTileIndex]
-                if cornerA.x < cornerC.x, nextTile.x > cornerB.x {
+                if nextTile.isInRectangle(cornerA: cornerA, cornerC: cornerC){
                     heightToCIsValid = false
-                } else if cornerA.x > cornerC.x, nextTile.x < cornerB.x {
-                    heightToCIsValid = false
-                } else if cornerA.x == cornerC.x, nextTile.x != cornerB.x {
-                    heightToCIsValid = false
-                } else if cornerA.y < cornerC.y, nextTile.y >= cornerC.y {
+                    continue
+                }
+                if cornerA.y < cornerC.y, nextTile.y >= cornerC.y {
                     CIsAttained = true
                 } else if cornerA.y > cornerC.y, nextTile.y <= cornerC.y {
                     CIsAttained = true
@@ -117,13 +123,11 @@ func day9_2025_B() throws -> Int {
             var DIsAttained = false
             while widthToDIsValid && !DIsAttained {
                 let nextTile = tiles[nextTileIndex]
-                if cornerA.y < cornerC.y, nextTile.y < cornerC.y {
+                if nextTile.isInRectangle(cornerA: cornerA, cornerC: cornerC){
                     widthToDIsValid = false
-                } else if cornerA.y > cornerC.y, nextTile.y > cornerC.y {
-                    widthToDIsValid = false
-                } else if cornerA.y == cornerC.y, nextTile.y != cornerC.y {
-                    widthToDIsValid = false
-                } else if cornerA.x < cornerC.x, nextTile.x <= cornerA.x {
+                    continue
+                }
+                if cornerA.x < cornerC.x, nextTile.x <= cornerA.x {
                     DIsAttained = true
                 } else if cornerA.x > cornerC.x, nextTile.x >= cornerA.x {
                     DIsAttained = true
@@ -141,13 +145,11 @@ func day9_2025_B() throws -> Int {
             let cornerD = Tile(x: cornerA.x, y: cornerC.y)
             while heightToAIsValid && !AIsAttained {
                 let nextTile = tiles[nextTileIndex]
-                if cornerA.x < cornerC.x, nextTile.x > cornerD.x {
+                if nextTile.isInRectangle(cornerA: cornerA, cornerC: cornerC){
                     heightToAIsValid = false
-                } else if cornerA.x > cornerC.x, nextTile.x < cornerD.x {
-                    heightToAIsValid = false
-                } else if cornerA.x == cornerC.x, nextTile.x != cornerD.x {
-                    heightToAIsValid = false
-                } else if cornerA.y < cornerC.y, nextTile.y <= cornerA.y {
+                    continue
+                }
+                if cornerA.y < cornerC.y, nextTile.y <= cornerA.y {
                     AIsAttained = true
                 } else if cornerA.y > cornerC.y, nextTile.y >= cornerA.y {
                     AIsAttained = true
@@ -160,7 +162,9 @@ func day9_2025_B() throws -> Int {
                 continue
             }
 
-            areas.append(cornerA.rectangleSize(with: cornerC))
+            let area = cornerA.rectangleSize(with: cornerC)
+//            print(area)
+            areas.append(area)
         }
     }
     print(areas)
@@ -168,3 +172,4 @@ func day9_2025_B() throws -> Int {
 }
 
 // 113826948: too low
+// 4503451603: too high
