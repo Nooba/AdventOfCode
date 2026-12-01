@@ -25,6 +25,14 @@ func day1_2026_A() throws -> Int {
 
 func day1_2026_B() throws -> Int {
     let lines = try FileReader(filename: "day1_2026_input").getLines()
-    _ = lines
-    return 0
+    let ids = lines.map { Int($0)! }
+    let buckets = ids.reduce(into: [Int:Int]()) { partialResult, id in
+        partialResult[id] = (partialResult[id] ?? 0) + 1
+    }
+    let sorted = buckets.sorted { leftTuple, rightTuple in
+        let (_, leftValue) = leftTuple
+        let (_, rightValue) = rightTuple
+        return rightValue > leftValue
+    }
+    return sorted.prefix(3).map { $0.key }.reduce(1, *)
 }
