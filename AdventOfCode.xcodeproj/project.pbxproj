@@ -216,6 +216,42 @@
 		1AF79C792B231FD3009422C6 /* day8_2023.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AF79C752B231FCD009422C6 /* day8_2023.swift */; };
 		1AF79C7B2B232517009422C6 /* day8_2023_example_part_2.txt in Resources */ = {isa = PBXBuildFile; fileRef = 1AF79C7A2B232517009422C6 /* day8_2023_example_part_2.txt */; };
 		1AF79C7D2B2328F8009422C6 /* Maths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AF79C7C2B2328F8009422C6 /* Maths.swift */; };
+		7A2600000000000000000005 /* day1_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000001 /* day1_2026.swift */; };
+		7A260000000000000000000C /* day2_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000008 /* day2_2026.swift */; };
+		7A2600000000000000000013 /* day3_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000000F /* day3_2026.swift */; };
+		7A260000000000000000001A /* day4_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000016 /* day4_2026.swift */; };
+		7A2600000000000000000021 /* day5_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000001D /* day5_2026.swift */; };
+		7A2600000000000000000028 /* day6_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000024 /* day6_2026.swift */; };
+		7A260000000000000000002F /* day7_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000002B /* day7_2026.swift */; };
+		7A2600000000000000000036 /* day8_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000032 /* day8_2026.swift */; };
+		7A260000000000000000003D /* day9_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000039 /* day9_2026.swift */; };
+		7A2600000000000000000044 /* day10_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000040 /* day10_2026.swift */; };
+		7A260000000000000000004B /* day11_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000047 /* day11_2026.swift */; };
+		7A2600000000000000000052 /* day12_2026.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000004E /* day12_2026.swift */; };
+		7A2600000000000000000006 /* day1_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000002 /* day1_2026_example.txt */; };
+		7A2600000000000000000007 /* day1_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000003 /* day1_2026_input.txt */; };
+		7A260000000000000000000D /* day2_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000009 /* day2_2026_example.txt */; };
+		7A260000000000000000000E /* day2_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000000A /* day2_2026_input.txt */; };
+		7A2600000000000000000014 /* day3_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000010 /* day3_2026_example.txt */; };
+		7A2600000000000000000015 /* day3_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000011 /* day3_2026_input.txt */; };
+		7A260000000000000000001B /* day4_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000017 /* day4_2026_example.txt */; };
+		7A260000000000000000001C /* day4_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000018 /* day4_2026_input.txt */; };
+		7A2600000000000000000022 /* day5_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000001E /* day5_2026_example.txt */; };
+		7A2600000000000000000023 /* day5_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000001F /* day5_2026_input.txt */; };
+		7A2600000000000000000029 /* day6_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000025 /* day6_2026_example.txt */; };
+		7A260000000000000000002A /* day6_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000026 /* day6_2026_input.txt */; };
+		7A2600000000000000000030 /* day7_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000002C /* day7_2026_example.txt */; };
+		7A2600000000000000000031 /* day7_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000002D /* day7_2026_input.txt */; };
+		7A2600000000000000000037 /* day8_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000033 /* day8_2026_example.txt */; };
+		7A2600000000000000000038 /* day8_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000034 /* day8_2026_input.txt */; };
+		7A260000000000000000003E /* day9_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000003A /* day9_2026_example.txt */; };
+		7A260000000000000000003F /* day9_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000003B /* day9_2026_input.txt */; };
+		7A2600000000000000000045 /* day10_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000041 /* day10_2026_example.txt */; };
+		7A2600000000000000000046 /* day10_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000042 /* day10_2026_input.txt */; };
+		7A260000000000000000004C /* day11_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000048 /* day11_2026_example.txt */; };
+		7A260000000000000000004D /* day11_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000049 /* day11_2026_input.txt */; };
+		7A2600000000000000000053 /* day12_2026_example.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A260000000000000000004F /* day12_2026_example.txt */; };
+		7A2600000000000000000054 /* day12_2026_input.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A2600000000000000000050 /* day12_2026_input.txt */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -492,6 +528,42 @@
 		1AF79C752B231FCD009422C6 /* day8_2023.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = day8_2023.swift; sourceTree = "<group>"; };
 		1AF79C7A2B232517009422C6 /* day8_2023_example_part_2.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = day8_2023_example_part_2.txt; sourceTree = "<group>"; };
 		1AF79C7C2B2328F8009422C6 /* Maths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Maths.swift; sourceTree = "<group>"; };
+		7A2600000000000000000001 /* day1_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day1_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000002 /* day1_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day1_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000003 /* day1_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day1_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000008 /* day2_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day2_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000009 /* day2_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day2_2026_example.txt; sourceTree = "<group>"; };
+		7A260000000000000000000A /* day2_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day2_2026_input.txt; sourceTree = "<group>"; };
+		7A260000000000000000000F /* day3_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day3_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000010 /* day3_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day3_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000011 /* day3_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day3_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000016 /* day4_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day4_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000017 /* day4_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day4_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000018 /* day4_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day4_2026_input.txt; sourceTree = "<group>"; };
+		7A260000000000000000001D /* day5_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day5_2026.swift; sourceTree = "<group>"; };
+		7A260000000000000000001E /* day5_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day5_2026_example.txt; sourceTree = "<group>"; };
+		7A260000000000000000001F /* day5_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day5_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000024 /* day6_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day6_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000025 /* day6_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day6_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000026 /* day6_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day6_2026_input.txt; sourceTree = "<group>"; };
+		7A260000000000000000002B /* day7_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day7_2026.swift; sourceTree = "<group>"; };
+		7A260000000000000000002C /* day7_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day7_2026_example.txt; sourceTree = "<group>"; };
+		7A260000000000000000002D /* day7_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day7_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000032 /* day8_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day8_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000033 /* day8_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day8_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000034 /* day8_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day8_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000039 /* day9_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day9_2026.swift; sourceTree = "<group>"; };
+		7A260000000000000000003A /* day9_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day9_2026_example.txt; sourceTree = "<group>"; };
+		7A260000000000000000003B /* day9_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day9_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000040 /* day10_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day10_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000041 /* day10_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day10_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000042 /* day10_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day10_2026_input.txt; sourceTree = "<group>"; };
+		7A2600000000000000000047 /* day11_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day11_2026.swift; sourceTree = "<group>"; };
+		7A2600000000000000000048 /* day11_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day11_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000049 /* day11_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day11_2026_input.txt; sourceTree = "<group>"; };
+		7A260000000000000000004E /* day12_2026.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = day12_2026.swift; sourceTree = "<group>"; };
+		7A260000000000000000004F /* day12_2026_example.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day12_2026_example.txt; sourceTree = "<group>"; };
+		7A2600000000000000000050 /* day12_2026_input.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = day12_2026_input.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -524,6 +596,7 @@
 				1AF79C342B1F1EBF009422C6 /* AdventOfCode-2023 */,
 				06D4616B2CFDAD9800FFEC7D /* AdventOfCode-2024 */,
 				06D8D0A92EDD96F7004CE1AE /* AdventOfCode-2025 */,
+				7A2600000000000000000055 /* AdventOfCode-2026 */,
 				060906042847BBDE0030C052 /* Products */,
 				1A0B36D52B4D6A8A0084F967 /* Frameworks */,
 			);
@@ -1511,6 +1584,145 @@
 			path = Day8;
 			sourceTree = "<group>";
 		};
+		7A2600000000000000000004 /* Day1 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000001 /* day1_2026.swift */,
+				7A2600000000000000000002 /* day1_2026_example.txt */,
+				7A2600000000000000000003 /* day1_2026_input.txt */,
+			);
+			path = Day1;
+			sourceTree = "<group>";
+		};
+		7A260000000000000000000B /* Day2 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000008 /* day2_2026.swift */,
+				7A2600000000000000000009 /* day2_2026_example.txt */,
+				7A260000000000000000000A /* day2_2026_input.txt */,
+			);
+			path = Day2;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000012 /* Day3 */ = {
+			isa = PBXGroup;
+			children = (
+				7A260000000000000000000F /* day3_2026.swift */,
+				7A2600000000000000000010 /* day3_2026_example.txt */,
+				7A2600000000000000000011 /* day3_2026_input.txt */,
+			);
+			path = Day3;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000019 /* Day4 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000016 /* day4_2026.swift */,
+				7A2600000000000000000017 /* day4_2026_example.txt */,
+				7A2600000000000000000018 /* day4_2026_input.txt */,
+			);
+			path = Day4;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000020 /* Day5 */ = {
+			isa = PBXGroup;
+			children = (
+				7A260000000000000000001D /* day5_2026.swift */,
+				7A260000000000000000001E /* day5_2026_example.txt */,
+				7A260000000000000000001F /* day5_2026_input.txt */,
+			);
+			path = Day5;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000027 /* Day6 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000024 /* day6_2026.swift */,
+				7A2600000000000000000025 /* day6_2026_example.txt */,
+				7A2600000000000000000026 /* day6_2026_input.txt */,
+			);
+			path = Day6;
+			sourceTree = "<group>";
+		};
+		7A260000000000000000002E /* Day7 */ = {
+			isa = PBXGroup;
+			children = (
+				7A260000000000000000002B /* day7_2026.swift */,
+				7A260000000000000000002C /* day7_2026_example.txt */,
+				7A260000000000000000002D /* day7_2026_input.txt */,
+			);
+			path = Day7;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000035 /* Day8 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000032 /* day8_2026.swift */,
+				7A2600000000000000000033 /* day8_2026_example.txt */,
+				7A2600000000000000000034 /* day8_2026_input.txt */,
+			);
+			path = Day8;
+			sourceTree = "<group>";
+		};
+		7A260000000000000000003C /* Day9 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000039 /* day9_2026.swift */,
+				7A260000000000000000003A /* day9_2026_example.txt */,
+				7A260000000000000000003B /* day9_2026_input.txt */,
+			);
+			path = Day9;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000043 /* Day10 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000040 /* day10_2026.swift */,
+				7A2600000000000000000041 /* day10_2026_example.txt */,
+				7A2600000000000000000042 /* day10_2026_input.txt */,
+			);
+			path = Day10;
+			sourceTree = "<group>";
+		};
+		7A260000000000000000004A /* Day11 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000047 /* day11_2026.swift */,
+				7A2600000000000000000048 /* day11_2026_example.txt */,
+				7A2600000000000000000049 /* day11_2026_input.txt */,
+			);
+			path = Day11;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000051 /* Day12 */ = {
+			isa = PBXGroup;
+			children = (
+				7A260000000000000000004E /* day12_2026.swift */,
+				7A260000000000000000004F /* day12_2026_example.txt */,
+				7A2600000000000000000050 /* day12_2026_input.txt */,
+			);
+			path = Day12;
+			sourceTree = "<group>";
+		};
+		7A2600000000000000000055 /* AdventOfCode-2026 */ = {
+			isa = PBXGroup;
+			children = (
+				7A2600000000000000000004 /* Day1 */,
+				7A260000000000000000000B /* Day2 */,
+				7A2600000000000000000012 /* Day3 */,
+				7A2600000000000000000019 /* Day4 */,
+				7A2600000000000000000020 /* Day5 */,
+				7A2600000000000000000027 /* Day6 */,
+				7A260000000000000000002E /* Day7 */,
+				7A2600000000000000000035 /* Day8 */,
+				7A260000000000000000003C /* Day9 */,
+				7A2600000000000000000043 /* Day10 */,
+				7A260000000000000000004A /* Day11 */,
+				7A2600000000000000000051 /* Day12 */,
+			);
+			path = "AdventOfCode-2026";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -1714,6 +1926,30 @@
 				06D461782CFDB2A500FFEC7D /* day2_2024_input.txt in Resources */,
 				061C60892D0C3D9D0078DCCC /* day13_2024_input.txt in Resources */,
 				061C608A2D0C3D9D0078DCCC /* day13_2024_example.txt in Resources */,
+				7A2600000000000000000006 /* day1_2026_example.txt in Resources */,
+				7A2600000000000000000007 /* day1_2026_input.txt in Resources */,
+				7A260000000000000000000D /* day2_2026_example.txt in Resources */,
+				7A260000000000000000000E /* day2_2026_input.txt in Resources */,
+				7A2600000000000000000014 /* day3_2026_example.txt in Resources */,
+				7A2600000000000000000015 /* day3_2026_input.txt in Resources */,
+				7A260000000000000000001B /* day4_2026_example.txt in Resources */,
+				7A260000000000000000001C /* day4_2026_input.txt in Resources */,
+				7A2600000000000000000022 /* day5_2026_example.txt in Resources */,
+				7A2600000000000000000023 /* day5_2026_input.txt in Resources */,
+				7A2600000000000000000029 /* day6_2026_example.txt in Resources */,
+				7A260000000000000000002A /* day6_2026_input.txt in Resources */,
+				7A2600000000000000000030 /* day7_2026_example.txt in Resources */,
+				7A2600000000000000000031 /* day7_2026_input.txt in Resources */,
+				7A2600000000000000000037 /* day8_2026_example.txt in Resources */,
+				7A2600000000000000000038 /* day8_2026_input.txt in Resources */,
+				7A260000000000000000003E /* day9_2026_example.txt in Resources */,
+				7A260000000000000000003F /* day9_2026_input.txt in Resources */,
+				7A2600000000000000000045 /* day10_2026_example.txt in Resources */,
+				7A2600000000000000000046 /* day10_2026_input.txt in Resources */,
+				7A260000000000000000004C /* day11_2026_example.txt in Resources */,
+				7A260000000000000000004D /* day11_2026_input.txt in Resources */,
+				7A2600000000000000000053 /* day12_2026_example.txt in Resources */,
+				7A2600000000000000000054 /* day12_2026_input.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1813,6 +2049,18 @@
 				1AE3084D2B319B8900ADE783 /* day17_2023.swift in Sources */,
 				06090636284907720030C052 /* day4.swift in Sources */,
 				1AE3083D2B2C493200ADE783 /* day15_2023.swift in Sources */,
+				7A2600000000000000000005 /* day1_2026.swift in Sources */,
+				7A260000000000000000000C /* day2_2026.swift in Sources */,
+				7A2600000000000000000013 /* day3_2026.swift in Sources */,
+				7A260000000000000000001A /* day4_2026.swift in Sources */,
+				7A2600000000000000000021 /* day5_2026.swift in Sources */,
+				7A2600000000000000000028 /* day6_2026.swift in Sources */,
+				7A260000000000000000002F /* day7_2026.swift in Sources */,
+				7A2600000000000000000036 /* day8_2026.swift in Sources */,
+				7A260000000000000000003D /* day9_2026.swift in Sources */,
+				7A2600000000000000000044 /* day10_2026.swift in Sources */,
+				7A260000000000000000004B /* day11_2026.swift in Sources */,
+				7A2600000000000000000052 /* day12_2026.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
