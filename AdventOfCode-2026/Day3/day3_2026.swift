@@ -7,10 +7,110 @@
 
 import Foundation
 
+private enum Value: String {
+    case tree = "#"
+    case empty = "."
+}
+
+private class Cell: CustomDebugStringConvertible {
+    var value: Value
+
+    init(value: String) {
+        self.value = Value(rawValue: value)!
+    }
+
+    var debugDescription: String {
+        return "\(value.rawValue)"
+    }
+}
+
+private class Map {
+    let rows: [[Cell]]
+
+    init(rows: [[Cell]]) {
+        self.rows = rows
+    }
+
+    var maxX: Int {
+        rows.map { $0.count }.max() ?? 0
+    }
+
+    var maxY: Int {
+        return rows.count
+    }
+
+    subscript(x: Int, y: Int) -> Cell? {
+        return rows[safe: y]?[safe: x].map { $0 }
+    }
+
+    subscript(tuple: (x: Int, y: Int)) -> Cell? {
+        self[tuple.x, tuple.y]
+    }
+
+    func newPosition(from position: (Int, Int), direction: Direction) -> (Int, Int) {
+        switch direction {
+        case .top:
+            return (position.0, position.1 - 1)
+        case .topLeft:
+            return (position.0 - 1, position.1 - 1)
+        case .left:
+            return (position.0 - 1, position.1)
+        case .downLeft:
+            return (position.0 - 1, position.1 + 1)
+        case .down:
+            return (position.0, position.1 + 1)
+        case .downRight:
+            return (position.0 + 1, position.1 + 1)
+        case .right:
+            return (position.0 + 1, position.1)
+        case .topRight:
+            return (position.0 + 1, position.1 - 1)
+        }
+    }
+}
+
+private enum Direction: CaseIterable {
+    case top
+    case topLeft
+    case left
+    case downLeft
+    case down
+    case downRight
+    case right
+    case topRight
+}
+
+private func parseLines(_ lines: [String]) -> Map {
+    let rows = lines.map { line in
+        line.map { cell in
+            let string = String(cell)
+            return Cell(value: string)
+        }
+    }
+    return Map(rows: rows)
+}
+
 func day3_2026_A() throws -> Int {
     let lines = try FileReader(filename: "day3_2026_input").getLines()
-    _ = lines
-    return 0
+    let map = parseLines(lines)
+    var result = 0
+    for i in 0..<map.maxX {
+        for j in 0..<map.maxY {
+            guard let cell = map[i, j],
+                  cell.value == .tree else {
+                continue
+            }
+            ((i+1)..<map.maxX).forEach { iIndex in
+                guard map[iIndex, j]?.value == .tree else { return }
+                let delta = iIndex - i
+                guard map[i, j + delta]?.value == .tree else { return }
+                guard map[i + delta, j + delta]?.value == .tree else { return }
+                result += 1
+            }
+        }
+    }
+    return result
+
 }
 
 // MARK: - Part B
