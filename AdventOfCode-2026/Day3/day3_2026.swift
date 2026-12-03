@@ -110,13 +110,41 @@ func day3_2026_A() throws -> Int {
         }
     }
     return result
-
 }
 
 // MARK: - Part B
 
 func day3_2026_B() throws -> Int {
     let lines = try FileReader(filename: "day3_2026_input").getLines()
-    _ = lines
-    return 0
+    let map = parseLines(lines)
+    var result = 0
+    for j in 0..<map.maxY {
+        for i in 0..<map.maxX {
+            guard let cell = map[i, j],
+                  cell.value == .tree else {
+                continue
+            }
+            (j..<map.maxY).forEach { jIndex in
+                (i..<map.maxX).forEach { iIndex in
+                    guard map[iIndex, jIndex]?.value == .tree else { return }
+                    let iDelta = iIndex - i
+                    let jDelta = jIndex - j
+                    guard iDelta > 0 else { return }
+                    let bottomLeftX = i - jDelta
+                    let bottomLeftY = j + iDelta
+                    let bottomRightX = i + iDelta - jDelta
+                    let bottomRightY = j + iDelta + jDelta
+                    guard map[bottomLeftX, bottomLeftY]?.value == .tree else { return }
+                    guard map[bottomRightX, bottomRightY]?.value == .tree else { return }
+//                    print("-----------------")
+//                    print("topLeft: \(i), \(j)")
+//                    print("topRight: \(iIndex), \(jIndex)")
+//                    print("bottomLeft: \(bottomLeftX), \(bottomLeftY)")
+//                    print("bottomRight: \(bottomRightX), \(bottomRightY)")
+                    result += 1
+                }
+            }
+        }
+    }
+    return result
 }
