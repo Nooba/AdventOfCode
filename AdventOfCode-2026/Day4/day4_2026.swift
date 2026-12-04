@@ -60,7 +60,8 @@ private func match(tester: String, with order: String) -> Bool {
 // MARK: - Part B
 
 func day4_2026_B() throws -> Int {
-    let lines = try FileReader(filename: "day4_2026_input").getLines()
-    _ = lines
-    return 0
+    let singleLine = try FileReader(filename: "day4_2026_input").getLines().reduce("", +)
+    let lineResult = processLine(string: singleLine)
+    print("line: \(singleLine), result: \(lineResult)")
+    return lineResult
 }
