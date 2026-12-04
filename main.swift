@@ -8,7 +8,7 @@
 import Foundation
 
 let start = Date()
-let result = try day3_2026_B()
+let result = try day4_2026_A()
 let finish = Date()
 let durationString = String(format: "%.3f", start.distance(to: finish))
 print("Result: \(result), computed in \(durationString) seconds")
