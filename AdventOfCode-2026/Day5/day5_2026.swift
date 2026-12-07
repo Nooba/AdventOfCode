@@ -137,8 +137,79 @@ func day5_2026_A() throws -> Int {
 
 // MARK: - Part B
 
+extension Collection {
+    func sequencesWithRepetition(ofCount length: Int) -> [[Element]] {
+        guard length > 0 else { return [[]] }
+        return sequencesWithRepetition(ofCount: length - 1).flatMap { prefix in
+            map { prefix + [$0] }
+        }
+    }
+}
+
+private class GenPermutation {
+    let instructions: [Instruction]
+
+    var resultMemoization: Int? = nil
+
+    init(instructions: [Instruction]) {
+        guard instructions[0].canStartPermutation else {
+            assertionFailure()
+        }
+        self.instructions = instructions
+    }
+
+    var result: Int {
+        if let memo = resultMemoization {
+            return memo
+        }
+        guard instructions[0].canStartPermutation else {
+            assertionFailure()
+            return 0
+        }
+        var value = 0
+        instructions.forEach { instruction in
+            if value > 9999 {
+                print("ERROR")
+            }
+            switch instruction {
+            case .append(let int):
+                guard value < 1000 else { break }
+                value = value * 10 + int
+            case .multiply(let int):
+                let nextValue = value * int
+                guard nextValue < 10000 else { break }
+                value = nextValue
+            case .divide(let int):
+                value /= int
+            case .replace(let int, let int2):
+                let string = "\(value)".replacingOccurrences(of: "\(int)", with: "\(int2)")
+                value = Int(string)!
+            case .octal:
+                let nextValue = Int(String(value, radix: 8))!
+                guard nextValue < 10000 else { break }
+                value = nextValue
+            case .backspace:
+                value /= 10
+            }
+        }
+        return value
+    }
+}
+
+
 func day5_2026_B() throws -> Int {
-    let lines = try FileReader(filename: "day5_2026_input").getLines()
-    _ = lines
-    return 0
+    let lines = try FileReader(filename: "day5_2026_example").getLines()
+    let allButtons = lines.first!.components(separatedBy: .whitespaces).map { Instruction.create(from: $0) }
+    let results = (1...allButtons.count + 3)
+
+    // Not good enough, we need to go further than allButtons.count, it’s like "all buttons possible", but we need to kill a branch when all remaining instructions are useless I guess.
+        .flatMap { allButtons.sequencesWithRepetition(ofCount: $0) }
+        .filter { $0[0].canStartPermutation }
+        .map { seq in
+            GenPermutation(instructions: seq).result
+        }
+    print(results)
+    let set = Set(results)
+//    print(set)
+    return set.reduce(0, +)
 }
