@@ -7,16 +7,6 @@
 
 import Foundation
 
-private class Cell {
-    let value: Int
-    let connected: [Cell]
-
-    init(value: Int, connected: [Cell]) {
-        self.value = value
-        self.connected = connected
-    }
-}
-
 private class Grid {
     var hash: [Int: [Int]] = [:]
 
@@ -56,9 +46,12 @@ private class Grid {
     }
 
     func findCenter() -> Int {
+//        var iterations = 1
         while removeBorder() {
-            print(hash)
+//            print(hash)
+//            iterations += 1
         }
+//        print(iterations)
         return hash.keys.first!
     }
 }
@@ -70,8 +63,134 @@ func day6_2026_A() throws -> Int {
 
 // MARK: - Part B
 
+// 20 Iterations. Grid is 41x41
+
+
+private class Cell: CustomDebugStringConvertible {
+    var value: Int
+
+    init(value: Int) {
+        self.value = value
+    }
+
+    var debugDescription: String {
+        return "\(value)"
+    }
+}
+
+private enum Direction: CaseIterable {
+    case top
+    case topLeft
+    case left
+    case downLeft
+    case down
+    case downRight
+    case right
+    case topRight
+}
+
+private class Map {
+    let rows: [[Int]]
+
+    var maxX: Int {
+        rows.map { $0.count }.max() ?? 0
+    }
+
+    var maxY: Int {
+        return rows.count
+    }
+
+    subscript(x: Int, y: Int) -> Int? {
+        return rows[safe: y]?[safe: x].map { $0 }
+    }
+
+    subscript(tuple: (x: Int, y: Int)) -> Int? {
+        self[tuple.x, tuple.y]
+    }
+
+    func newPosition(from position: (Int, Int), direction: Direction) -> (Int, Int) {
+        switch direction {
+        case .top:
+            return (position.0, position.1 - 1)
+        case .topLeft:
+            return (position.0 - 1, position.1 - 1)
+        case .left:
+            return (position.0 - 1, position.1)
+        case .downLeft:
+            return (position.0 - 1, position.1 + 1)
+        case .down:
+            return (position.0, position.1 + 1)
+        case .downRight:
+            return (position.0 + 1, position.1 + 1)
+        case .right:
+            return (position.0 + 1, position.1)
+        case .topRight:
+            return (position.0 + 1, position.1 - 1)
+        }
+    }
+
+    init(grid: Grid, totalSize: Int) {
+        let gridHash = grid.hash
+        var usedValues = Set<Int>()
+        let corner = (gridHash.first { (key: Int, value: [Int]) in
+            value.count == 2
+        })!.key
+        var finishedRows: [[Int]] = []
+        var nextStart = corner
+        while finishedRows.count < totalSize {
+            var row = [nextStart]
+            usedValues.insert(nextStart)
+            var forbiddenValues = Set<Int>()
+            var next = nextStart
+            while row.count < totalSize {
+                let nextInRow = (gridHash[next]?.first {
+                    guard !usedValues.contains($0) && !forbiddenValues.contains($0) else {
+                        return false
+                    }
+                    let neighbors = gridHash[$0] ?? []
+                    let unusedNeighbors = neighbors.filter { !usedValues.contains($0) }
+                    guard unusedNeighbors.count <= 2 else {
+                        return false
+                    }
+                    let isConnectedToForbiddenValues = forbiddenValues.contains(gridHash[$0] ?? [])
+                    guard !isConnectedToForbiddenValues else { return false }
+                    let validNeighbors = neighbors.filter {
+                        !usedValues.contains($0)
+                        && !forbiddenValues.contains($0)
+                        && !forbiddenValues.contains(gridHash[$0] ?? [])
+                    }
+                    if (usedValues.count == ((totalSize * totalSize) - 1)) {
+                        return validNeighbors.isEmpty
+                    }
+                    let valid = validNeighbors.count <= 2 && validNeighbors.count > 0
+                    if valid {
+                        return true
+                    }
+                    return false
+                })!
+                let leftOvers = gridHash[next]?.filter { $0 != nextInRow } ?? []
+                forbiddenValues.formUnion(leftOvers)
+                row.append(nextInRow)
+                usedValues.insert(nextInRow)
+                print("row: \(row), forbidden: \(forbiddenValues), used: \(usedValues)")
+                next = nextInRow
+            }
+            finishedRows.append(row)
+            forbiddenValues.removeAll(keepingCapacity: true)
+            nextStart = (gridHash[row.first!]?.first { !usedValues.contains($0) }) ?? -1
+        }
+
+        rows = finishedRows
+    }
+
+}
+
 func day6_2026_B() throws -> Int {
-    let lines = try FileReader(filename: "day6_2026_input").getLines()
-    _ = lines
+//    let lines = try FileReader(filename: "day6_2026_input").getLines()
+//    let grid = Grid(input: lines)
+//    let map = Map(grid: grid, totalSize: 41)
+    let lines = try FileReader(filename: "day6_2026_example").getLines()
+    let grid = Grid(input: lines)
+    let map = Map(grid: grid, totalSize: 3)
     return 0
 }
