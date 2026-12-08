@@ -197,19 +197,66 @@ private class GenPermutation {
 }
 
 
-func day5_2026_B() throws -> Int {
-    let lines = try FileReader(filename: "day5_2026_example").getLines()
-    let allButtons = lines.first!.components(separatedBy: .whitespaces).map { Instruction.create(from: $0) }
-    let results = (1...allButtons.count + 3)
 
-    // Not good enough, we need to go further than allButtons.count, it’s like "all buttons possible", but we need to kill a branch when all remaining instructions are useless I guess.
-        .flatMap { allButtons.sequencesWithRepetition(ofCount: $0) }
-        .filter { $0[0].canStartPermutation }
-        .map { seq in
-            GenPermutation(instructions: seq).result
+// B - Version 2
+
+private extension Instruction {
+    func apply(to value: Int) -> Int {
+        guard value < 9999 else {
+            return value
         }
-    print(results)
-    let set = Set(results)
-//    print(set)
-    return set.reduce(0, +)
+        switch self {
+        case .append(let int):
+            guard value < 1000 else { return value }
+            return value * 10 + int
+        case .multiply(let int):
+            let nextValue = value * int
+            guard nextValue < 10000 else { return value }
+            return nextValue
+        case .divide(let int):
+            return value / int
+        case .replace(let int, let int2):
+            let string = "\(value)".replacingOccurrences(of: "\(int)", with: "\(int2)")
+            return Int(string)!
+        case .octal:
+            let nextValue = Int(String(value, radix: 8))!
+            guard nextValue < 10000 else { return value }
+            return nextValue
+        case .backspace:
+            return value / 10
+        }
+    }
+}
+
+private class System {
+    let instructions: [Instruction]
+    var currentResults = Set<Int>([0])
+
+    init(instructions: [Instruction]) {
+        self.instructions = instructions
+    }
+
+    func iterate() -> Bool {
+        let before = currentResults
+        currentResults.forEach { result in
+            instructions.forEach { instruction in
+                currentResults.insert(instruction.apply(to: result))
+            }
+        }
+        return currentResults.count != before.count
+    }
+
+    var result: Int {
+        currentResults.reduce(0, +)
+    }
+}
+
+func day5_2026_B() throws -> Int {
+    let lines = try FileReader(filename: "day5_2026_input").getLines()
+    let allButtons = lines.first!.components(separatedBy: .whitespaces).map { Instruction.create(from: $0) }
+    let system = System(instructions: allButtons)
+    while system.iterate() {
+        print(system.result)
+    }
+    return system.result
 }
