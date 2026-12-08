@@ -40,3 +40,16 @@ func parseRegexp<T>(_ input: String,
     }
     return try processGroups(actions)
 }
+
+/// Like `parseRegexp`, but returns `nil` when the pattern doesn't match instead of throwing.
+/// Errors thrown by `processGroups` still propagate.
+func parseRegexpIfMatching<T>(_ input: String,
+                              capturePattern: String,
+                              getAllMatches: Bool = false,
+                              processGroups: (([String]) throws -> T)) throws -> T? {
+    do {
+        return try parseRegexp(input, capturePattern: capturePattern, getAllMatches: getAllMatches, processGroups: processGroups)
+    } catch AoCError.wrongFormat {
+        return nil
+    }
+}
