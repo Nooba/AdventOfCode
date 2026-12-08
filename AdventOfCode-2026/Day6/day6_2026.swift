@@ -148,16 +148,19 @@ private class Map {
                         return false
                     }
                     let neighbors = gridHash[$0] ?? []
+                    if let above = finishedRows.last?[row.count], !neighbors.contains(above) {
+                        return false
+                    }
                     let unusedNeighbors = neighbors.filter { !usedValues.contains($0) }
                     guard unusedNeighbors.count <= 2 else {
                         return false
                     }
-                    let isConnectedToForbiddenValues = forbiddenValues.contains(gridHash[$0] ?? [])
+                    let isConnectedToForbiddenValues = !forbiddenValues.isDisjoint(with: gridHash[$0] ?? [])
                     guard !isConnectedToForbiddenValues else { return false }
                     let validNeighbors = neighbors.filter {
                         !usedValues.contains($0)
                         && !forbiddenValues.contains($0)
-                        && !forbiddenValues.contains(gridHash[$0] ?? [])
+                        && forbiddenValues.isDisjoint(with: gridHash[$0] ?? [])
                     }
                     if (usedValues.count == ((totalSize * totalSize) - 1)) {
                         return validNeighbors.isEmpty
@@ -189,8 +192,38 @@ func day6_2026_B() throws -> Int {
 //    let lines = try FileReader(filename: "day6_2026_input").getLines()
 //    let grid = Grid(input: lines)
 //    let map = Map(grid: grid, totalSize: 41)
-    let lines = try FileReader(filename: "day6_2026_example").getLines()
+    let lines = try FileReader(filename: "day6_2026_input").getLines()
     let grid = Grid(input: lines)
-    let map = Map(grid: grid, totalSize: 3)
+    let map = Map(grid: grid, totalSize: 41)
+    (0..<map.maxX).forEach { x in
+        (0..<map.maxY).forEach { y in
+            if map[x, y] == 2026 {
+                print("2026: \(x), \(y)")
+            }
+            if map[x, y] == 1 {
+                print("1: \(x), \(y)")
+            }
+            if map[x, y] == 2 {
+                print("2: \(x), \(y)")
+            }
+            if map[x, y] == 3 {
+                print("3: \(x), \(y)")
+            }
+        }
+    }
+//    2: 9, 7
+//    2026: 14, 27
+//    1: 27, 36
+//    3: 36, 31
+
+
+//    The light with ID 1 goes at coordinates 47,30.
+//    The light with ID 2 goes at coordinates 29,59.
+//    The light with ID 3 goes at coordinates 56,35.
+
+// Need vertical flip of the first values
+
+    // 2026 vs 1 == -13 + 9
+    // Solution -> 34, 39
     return 0
 }

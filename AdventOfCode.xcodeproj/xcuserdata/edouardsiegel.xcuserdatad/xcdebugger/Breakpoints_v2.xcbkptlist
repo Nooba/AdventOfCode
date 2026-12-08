@@ -18,36 +18,6 @@
             endingLineNumber = "154"
             landmarkName = "day7_2025_B()"
             landmarkType = "9">
-            <Locations>
-               <Location
-                  uuid = "8490CAFD-7BD8-4A02-B179-5272A9E648AA - ea3c3c314db7e827"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "AdventOfCode.day7_2025_B() throws -&gt; Swift.Int"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2025/Day7/day7_2025.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "154"
-                  endingLineNumber = "154">
-               </Location>
-               <Location
-                  uuid = "8490CAFD-7BD8-4A02-B179-5272A9E648AA - ea3c3c314db7e827"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "AdventOfCode.day7_2025_B() throws -&gt; Swift.Int"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2025/Day7/day7_2025.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "154"
-                  endingLineNumber = "154">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -80,36 +50,6 @@
             endingLineNumber = "105"
             landmarkName = "day8_2025_B()"
             landmarkType = "9">
-            <Locations>
-               <Location
-                  uuid = "2D06EE19-3A7D-435A-9EFB-AB025C568C8A - 6a2eeb6adfaba9d5"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "AdventOfCode.day8_2025_B() throws -&gt; Swift.Int"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2025/Day8/day8_2025.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "105"
-                  endingLineNumber = "105">
-               </Location>
-               <Location
-                  uuid = "2D06EE19-3A7D-435A-9EFB-AB025C568C8A - 6a2eeb6adfaba9d5"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "AdventOfCode.day8_2025_B() throws -&gt; Swift.Int"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2025/Day8/day8_2025.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "105"
-                  endingLineNumber = "105">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -174,36 +114,6 @@
             endingLineNumber = "21"
             landmarkName = "day1_2026_A()"
             landmarkType = "9">
-            <Locations>
-               <Location
-                  uuid = "8AFD2537-44BC-456A-A3C8-08772BCECE75 - 38360ccc4de696ec"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "AdventOfCode.day1_2026_A() throws -&gt; Swift.Int"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2026/Day1/day1_2026.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "21"
-                  endingLineNumber = "21">
-               </Location>
-               <Location
-                  uuid = "8AFD2537-44BC-456A-A3C8-08772BCECE75 - 76b187c45e0a5be6"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #4 ((key: Swift.Int, value: Swift.Int)) -&gt; Swift.Int in AdventOfCode.day1_2026_A() throws -&gt; Swift.Int"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2026/Day1/day1_2026.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "21"
-                  endingLineNumber = "21">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
@@ -444,36 +354,6 @@
             endingLineNumber = "146"
             landmarkName = "init(grid:totalSize:)"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "336B1DB4-5623-471A-AB5C-422A4541641C - c85adede113a1679"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "AdventOfCode.Map.init(grid: AdventOfCode.Grid, totalSize: Swift.Int) -&gt; AdventOfCode.Map"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2026/Day6/day6_2026.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "146"
-                  endingLineNumber = "146">
-               </Location>
-               <Location
-                  uuid = "336B1DB4-5623-471A-AB5C-422A4541641C - e47b4bdd166fce93"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #2 (Swift.Int) -&gt; Swift.Bool in AdventOfCode.Map.init(grid: AdventOfCode.Grid, totalSize: Swift.Int) -&gt; AdventOfCode.Map"
-                  moduleName = "AdventOfCode"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/edouardsiegel/Sources/AdventOfCode/AdventOfCode-2026/Day6/day6_2026.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "147"
-                  endingLineNumber = "147">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy
